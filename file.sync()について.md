@@ -36,4 +36,5 @@ sync=メモリとディスクの同期.
 [[When to flush a file in Go?](https://stackoverflow.com/questions/10862375/when-to-flush-a-file-in-go)](https://stackoverflow.com/questions/10862375/when-to-flush-a-file-in-go)
 
 
-結論, module02/ex01, 複数ゴルーチンでダウンロードしたファイルをプログラム内で再利用するのでsyncする必要ありと考えた
+# 結論
+module02/ex01, 複数ゴルーチンでダウンロードしたファイルをプログラム内で再利用するのでsyncする必要ありと考えた
